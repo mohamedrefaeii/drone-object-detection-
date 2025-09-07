@@ -91,6 +91,4 @@ docker run --device=/dev/video0:/dev/video0 drone-detection
 
 Feel free to contribute improvements, bug fixes, or additional features.
 
-## License
 
-[Add license information]
